@@ -1,0 +1,12 @@
+.godot/
+*.tmp
+export/
+export_credentials.cfg
+orchard*.cfg
+.env
+.env.*
+*.log
+*.exe
+*.pck
+.DS_Store
+Thumbs.db
