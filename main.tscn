@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="Script" path="res://game.gd" id="1_main"]
+[ext_resource type="Script" path="res://art/garden.gd" id="2_board"]
+[ext_resource type="Script" path="res://art/orchard.gd" id="3_sky"]
+[ext_resource type="Script" path="res://art/sound.gd" id="4_music"]
+
+[node name="DewfallGarden" type="Node2D"]
+
+[node name="Orchard" type="Node2D" parent="."]
+script = ExtResource("3_sky")
+
+[node name="Garden" type="Node2D" parent="."]
+visible = false
+script = ExtResource("2_board")
+
+[node name="Sound" type="Node" parent="."]
+script = ExtResource("4_music")
+
+[node name="Game" type="Node2D" parent="."]
+script = ExtResource("1_main")
